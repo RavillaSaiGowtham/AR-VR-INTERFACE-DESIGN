@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Immersive AR/VR Interface — Demo</title>
+<meta name="description" content="AR/VR interface landing page with demo enter-immersive actions and responsive layout." />
+<style>
+  :root{
+    --bg:#071022;
+    --panel:#0b1220;
+    --muted:#9fb0c1;
+    --accent1:#5eead4;
+    --accent2:#60a5fa;
+    --glass: rgba(255,255,255,0.04);
+    --radius:14px;
+    --max:1100px;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+    background:linear-gradient(180deg,var(--bg) 0%, #031426 100%);
+    color:#e8f3f7;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    padding:18px;
+    display:flex;
+    justify-content:center;
+  }
+  .wrap{width:100%;max-width:var(--max)}
+  header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
+  .brand{display:flex;gap:12px;align-items:center;text-decoration:none;color:inherit}
+  .logo{width:46px;height:46px;border-radius:10px;background:linear-gradient(135deg,var(--accent1),var(--accent2));display:grid;place-items:center;color:#012026;font-weight:800;box-shadow:0 10px 30px rgba(8,14,24,0.6)}
+  nav{display:flex;gap:14px;align-items:center}
+  nav a{color:var(--muted);text-decoration:none;font-weight:600}
+  nav a.cta{background:linear-gradient(90deg,var(--accent1),var(--accent2));padding:.5rem .9rem;border-radius:10px;color:#012026}
+
+  /* HERO */
+  .hero{
+    display:grid;
+    grid-template-columns:1fr 420px;
+    gap:20px;
+    align-items:center;
+    background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+    padding:18px;border-radius:var(--radius);
+    box-shadow:0 14px 40px rgba(0,0,0,0.6);
+  }
+  .hero-left{}
+  h1{font-size:clamp(1.6rem,3.6vw,2.4rem);margin:0 0 .5rem 0;line-height:1.02}
+  p.lead{color:var(--muted);margin:0 0 1rem 0;max-width:56ch}
+  .buttons{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{
+    padding:.65rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,0.04);
+    background:var(--glass);color:var(--accent1);font-weight:700;text-decoration:none;cursor:pointer;
+  }
+  .btn.primary{background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#042;box-shadow:0 12px 30px rgba(60,180,200,0.08)}
+  .meta{margin-top:12px;display:flex;gap:12px;color:var(--muted);flex-wrap:wrap}
+  .meta .chip{background:rgba(255,255,255,0.02);padding:.45rem .7rem;border-radius:999px;font-size:.88rem}
+
+  /* RIGHT: immersive mock */
+  .mock{
+    perspective:
